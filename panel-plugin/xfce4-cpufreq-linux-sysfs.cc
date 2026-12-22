@@ -72,7 +72,7 @@ cpufreq_sysfs_read_current ()
         std::string file;
 
         /* read current cpu freq */
-        guint cur_freq;
+        guint cur_freq = 0;
         file = xfce4::sprintf (SYSFS_BASE "/cpu%zu/cpufreq/scaling_cur_freq", i);
         cpufreq_sysfs_read_uint (file, &cur_freq);
 
