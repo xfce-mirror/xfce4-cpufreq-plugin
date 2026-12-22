@@ -1,3 +1,31 @@
+1.3.1 (2026-12-22)
+=====
+- build: Fix -Wmaybe-uninitialized
+- Rename po/POTFILES.in to po/POTFILES
+- Use icon-name in about dialog
+- Use xfce_panel_gtk_show_about_dialog if available
+- build: Bump min required versions
+- Fix a string leak in button_fontcolor_clicked
+- Fix aggregate init failure with gcc16
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Remove also #include <config.h>
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (Canada),
+  English (United Kingdom), Estonian, French, Galician, Georgian,
+  German, Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Occitan (post 1500), Polish, Portuguese, Portuguese
+  (Brazil), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish,
+  Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 1.3.0 (2025-05-19)
 =====
 Meson has been added as a build system in this release, and the
