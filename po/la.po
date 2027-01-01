@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-cpufreq-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"PO-Revision-Date: 2013-07-03 18:53+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:115
+msgid "Select font..."
+msgstr "Sēlige typum..."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:116
+msgid "Select font family and size to use for the labels."
+msgstr "Sēlige familiam et magnitūdinem typi prō titulīs."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:121
+msgid "Right-click to revert to the default font."
+msgstr "Preme clāvem dextram mūris ut typum praedēsignātum restituās."
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:133
+msgid "Select font"
+msgstr "Sēlige typum"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:190
+msgid "Right-click to revert to the default color"
+msgstr "Preme clāvem dextram mūris ut colōrem praedēsignātum restituās"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:307
+msgid "Configure CPU Frequency Monitor"
+msgstr "Optiōnēs īnspectiōnis frequentiae CPU"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:310
+#: panel-plugin/xfce4-cpufreq-overview.cc:242
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:330
+msgid "<b>Monitor</b>"
+msgstr "<b>Īnspectiō</b>"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:347
+msgid "_Update interval:"
+msgstr "_Intervāllum renovātiōnis:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:366
+msgid "<b>Panel</b>"
+msgstr "<b>Tabula</b>"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:387
+msgid "_Font:"
+msgstr "_Typus:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:408
+msgid "_Font color:"
+msgstr "Colo_r typi:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:418
+msgid "Select font color"
+msgstr "Sēlige colōrem typi"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:432
+msgid "_Display CPU:"
+msgstr "_Ostende CPU:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:448
+msgid "min"
+msgstr "minimum"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:449
+msgid "avg"
+msgstr "valor medius"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:450
+msgid "max"
+msgstr "maximum"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:484
+msgid "Unit:"
+msgstr "Ūnitās:"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:494
+msgid "Auto"
+msgstr "Suā sponte"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:495
+msgid "GHz"
+msgstr "GHz"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:496
+msgid "MHz"
+msgstr "MHz"
+
+#. check buttons for display widgets in panel
+#: panel-plugin/xfce4-cpufreq-configure.cc:521
+msgid "_Keep compact"
+msgstr "Servā fōrmam com_pactam"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:528
+msgid "Show text in a single _line"
+msgstr "Ostende textum in ūnā _līneā"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:535
+msgid "Show CPU _icon"
+msgstr "Ostende īcō_nem CPU"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:542
+msgid "Adjust CPU icon color according to frequency"
+msgstr "Mūtā colōrem īcōnis CPU secundum frequentiam"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:549
+msgid "Show CPU fre_quency"
+msgstr "Ostende fre_quentiam CPU"
+
+#: panel-plugin/xfce4-cpufreq-configure.cc:556
+msgid "Show CPU _governor"
+msgstr "Ostende _gubernātōrem CPU"
+
+#: panel-plugin/xfce4-cpufreq-linux.cc:69
+msgid ""
+"Your system does not support cpufreq.\n"
+"The plugin only shows the current cpu frequency"
+msgstr "Systēma tuum cpufreq nōn sustinet.\nĪnsertum tantum frequentiam praesentem CPU ostendit"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:79
+msgid "Scaling driver:"
+msgstr "Moderātor frequentiae:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:90
+msgid "No scaling driver available"
+msgstr "Nūllus moderātor frequentiae praestō est"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:104
+msgid "Available frequencies:"
+msgstr "Frequentiae praestō:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:162
+msgid "Available governors:"
+msgstr "Gubernātōrēs praestō:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:189
+msgid "Current governor:"
+msgstr "Gubernātor praesēns:"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:239
+msgid "CPU Information"
+msgstr "Īnfōrmātiō CPU"
+
+#: panel-plugin/xfce4-cpufreq-overview.cc:246
+msgid "An overview of all the CPUs in the system"
+msgstr "Cōnspectus omnium CPU in systēmate"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:111
+msgid "current min"
+msgstr "praesēns minimum"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:164
+msgid "current avg"
+msgstr "praesēns valor medius"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:207
+msgid "current max"
+msgstr "praesēns maximum"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:572
+msgid "No CPU information available."
+msgstr "Nūlla īnfōrmātiō CPU praestō est."
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:580
+#, c-format
+msgid "%zu cpu available"
+msgid_plural "%zu cpus available"
+msgstr[0] "%zu CPU praestō est"
+msgstr[1] "%zu CPU praestō sunt"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:588
+msgid "Frequency: "
+msgstr "Frequentia: "
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:595
+msgid "Governor: "
+msgstr "Gubernātor: "
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1006 panel-plugin/cpufreq.desktop.in:5
+msgid "Show CPU frequencies and governor"
+msgstr "Ostende frequentiās CPU et gubernātōrem"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1030
+msgid ""
+"Your system is not configured correctly to support CPU frequency scaling!"
+msgstr "Systēma tuum nōn rēctē cōnstitūtum est ad frequentiam CPU mūtandam!"
+
+#: panel-plugin/xfce4-cpufreq-plugin.cc:1036
+msgid "Your system is not supported yet!"
+msgstr "Systēma tuum nōndum sustinētur!"
+
+#: panel-plugin/xfce4-cpufreq-utils.cc:80
+msgid ""
+"The CPU displayed by the XFCE cpufreq plugin has been reset to a default "
+"value"
+msgstr "Optiō CPU ostendendī in īnsertō Xfce cpufreq ad valōrem praedēsignātum restitūta est"
+
+#: panel-plugin/cpufreq.desktop.in:4
+msgid "CPU Frequency Monitor"
+msgstr "Īnspectiō frequentiae CPU"
